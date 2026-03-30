@@ -1,0 +1,16 @@
+{
+  "name": "escapejs",
+  "version": "1.0.0",
+  "description": "Escape helper script",
+  "main": "escape.js",
+  "scripts": {
+    "test": "echo No tests configured",
+    "build": "terser escape.js --compress --mangle --output dist/escape.min.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "terser": "^5.46.1"
+  }
+}
