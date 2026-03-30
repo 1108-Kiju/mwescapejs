@@ -88,7 +88,7 @@ $(function() {
   escapeCopyButton.textContent = "この記事をエスケープ転載";
   escapeCopyButton.classList.add("button");
   escapeCopyButton.addEventListener("click", function() {
-    var url = "https://enpedia.rxy.jp/w/index.php?title=" + pageTitle + "&action=edit&summary=[[jawp:" + pageTitle + "]]の" + latestTimestamp + "の版よりエスケープ転載。投稿者: " + userList + "。";
+    var url = "https://enpedia.org/w/index.php?title=" + pageTitle + "&action=edit&summary=[[jawp:" + pageTitle + "]]の" + latestTimestamp + "の版よりエスケープ転載。投稿者: " + userList + "。";
     window.open(url, "_blank");
   });
   containerDiv.appendChild(escapeCopyButton);
