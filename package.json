@@ -5,7 +5,9 @@
   "main": "escape.js",
   "scripts": {
     "test": "echo No tests configured",
-    "build": "terser escape.js --compress --mangle --output dist/escape.min.js"
+    "build:escape": "terser escape.js --compress --mangle --output dist/escape.min.js",
+    "build:site": "terser escape-site.js --compress --mangle --output dist/escape-site.min.js",
+    "build": "npm run build:escape && npm run build:site"
   },
   "keywords": [],
   "author": "",
