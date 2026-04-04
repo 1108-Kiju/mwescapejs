@@ -9,13 +9,13 @@
 
 ## ブックマークレットで読み込む（jsDelivr）
 
-### 既存版（Enpedia 固定）
+### 既存版（Enpedia固定）
 
 ```js
 javascript:(function(){const s = document.createElement("script"); s.src="https://cdn.jsdelivr.net/gh/1108-Kiju/mwescapejs@main/dist/escape.min.js"; document.body.appendChild(s);})()
 ```
 
-### サイト指定版（推奨）
+### サイト指定版
 
 `site`（または `target`）クエリで移入先サイトを指定できます。
 
